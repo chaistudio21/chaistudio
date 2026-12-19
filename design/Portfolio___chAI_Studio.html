@@ -1,0 +1,380 @@
+<!DOCTYPE html><html lang="ko" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio — chAI Studio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="274143dc537799bc===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-blue': '#0066FF',
+        'brand-cyan': '#00F0FF',
+        'success': '#10B981',
+        'warning': '#F59E0B',
+        'light-primary': '#0050CB',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0066FF',
+        'light-on-primary-container': '#F8F7FF',
+        'light-secondary': '#425CA0',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#9BB4FE',
+        'light-on-secondary-container': '#294487',
+        'light-tertiary': '#A33200',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#CC4204',
+        'light-on-tertiary-container': '#FFF6F4',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#191B24',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D8D9E6',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F3FF',
+        'light-surface-container': '#ECEDFA',
+        'light-surface-container-high': '#E6E7F4',
+        'light-surface-container-highest': '#E1E2EE',
+        'light-on-surface': '#191B24',
+        'light-surface-variant': '#DEE2F5',
+        'light-on-surface-variant': '#424656',
+        'light-outline': '#727687',
+        'light-outline-variant': '#C2C6D8',
+        'light-inverse-surface': '#2E303A',
+        'light-inverse-on-surface': '#EFF0FD',
+        'light-inverse-primary': '#B3C5FF',
+        'dark-primary': '#B3C5FF',
+        'dark-on-primary': '#002B75',
+        'dark-primary-container': '#0066FF',
+        'dark-on-primary-container': '#F8F7FF',
+        'dark-secondary': '#B3C5FF',
+        'dark-on-secondary': '#0A2C6E',
+        'dark-secondary-container': '#284386',
+        'dark-on-secondary-container': '#9AB3FD',
+        'dark-tertiary': '#FFB59D',
+        'dark-on-tertiary': '#5D1900',
+        'dark-tertiary-container': '#CC4204',
+        'dark-on-tertiary-container': '#FFF6F4',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#10131C',
+        'dark-on-background': '#E1E2EE',
+        'dark-surface': '#10131C',
+        'dark-surface-dim': '#10131C',
+        'dark-surface-bright': '#363943',
+        'dark-surface-container-lowest': '#0B0E16',
+        'dark-surface-container-low': '#191B24',
+        'dark-surface-container': '#1D1F28',
+        'dark-surface-container-high': '#272A33',
+        'dark-surface-container-highest': '#32343E',
+        'dark-on-surface': '#E1E2EE',
+        'dark-surface-variant': '#424656',
+        'dark-on-surface-variant': '#C2C6D8',
+        'dark-outline': '#8C90A1',
+        'dark-outline-variant': '#424656',
+        'dark-inverse-surface': '#E1E2EE',
+        'dark-inverse-on-surface': '#2E303A',
+        'dark-inverse-primary': '#0054D6',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Ubuntu"', 'sans-serif'],
+        'label': ['"Space Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&amp;family=Space+Grotesk:wght@500;600;700&amp;family=Space+Mono:wght@400;700&amp;family=Ubuntu:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .studio-grid-bg {
+      background-image:
+        linear-gradient(to right, rgba(66, 70, 86, 0.22) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(66, 70, 86, 0.22) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+  </style>
+</head><body class="bg-dark-surface text-dark-on-surface font-body antialiased"><whale-quicksearch translate="no" style="visibility: visible;"></whale-quicksearch>
+
+  <div class="min-h-screen flex flex-col bg-dark-surface">
+
+    <!-- Shared Header Shell -->
+    <header class="sticky top-0 z-40 bg-dark-surface-container-lowest/95 border-b border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-lg md:gap-gutter-xl">
+          <a href="../portfolio/Portfolio.html" class="flex items-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan rounded">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAdo3ikEjojcKToSqt5TvtieHbR1Xs64KBJrrLXWks5dgyw5rpg0u2H7PjMRG4KboTgI8HLbvxb6mfhF0H6B3YspRHmrbthXweDwf4-v1hf-YhuqGxS7XHWbQlq61bp3677LHMQxJ02vuUE7YJ8k98fQC2vMwBhIMVjV7cVr5vygc6DnubsPxYDgvpeTwuBJVZwB5PYF6GhyCpxqCV9XgYb0l36gqCzP-WZpEj_wp2s1cS8gkKHqMM17eWp" alt="chAI Studio 로고" class="h-11 w-auto object-contain rounded-sm border border-dark-outline-variant" data-stitch-original-src="54dcc9898fdedc41===../../images/chai-logo-cropped.png">
+          </a>
+
+          <nav aria-label="Primary Navigation" class="flex items-center gap-gutter-sm md:gap-gutter-md">
+            <a href="../studio/ChaiStudio.html" class="px-gutter-md py-gutter-sm rounded font-headline uppercase tracking-wider text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">CHAI STUDIO</span>
+            </a>
+            <a href="../portfolio/Portfolio.html" aria-current="page" class="px-gutter-md py-gutter-sm rounded bg-dark-surface-container-high border border-brand-cyan/40 font-headline uppercase tracking-wider text-label-lg text-brand-cyan transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">PORTFOLIO</span>
+            </a>
+            <a href="../contact/Contact.html" class="px-gutter-md py-gutter-sm rounded font-headline uppercase tracking-wider text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">CONTACT</span>
+            </a>
+          </nav>
+        </div>
+
+        <a href="../admin/Admin.html" aria-label="관리자 페이지" title="Admin" class="inline-flex items-center justify-center w-8 h-8 rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface-variant hover:border-brand-cyan hover:text-brand-cyan font-headline uppercase text-label-sm transition-colors duration-state-change">
+          <span data-design-text-token="label-sm">A</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1">
+      <!-- Hero Slogan Section -->
+      <section class="relative overflow-hidden border-b border-dark-outline-variant bg-dark-surface-container-lowest">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrB_DlwJwUm-EwqPQPFyXSL3tkXsdw_kDq_XqypYrV7EwcXio0z2P2xtePPU68ySplLuojdDuSBMwrJ8RMeC7u6WvaGiKfrk3Jl90VsUyEcb1uIRUxqxZpOfsv6I_FW4oPP-x3W9cIH9yo3072pciikP7LuzE6YpU-sqh0E7JoteYpr9pOSteNTE9wTEmlllBuVNJLjpeEYLL08qiLcA71Ydi-NiHGl7qQR2XXr_PtQ3unp6_3-Oq-rqg08Y-0bg" alt aria-hidden="true" class="absolute inset-0 w-full h-full object-cover opacity-75 pointer-events-none" data-stitch-original-src="8fa6b82d0230e9ca===../../images/hero_future_pattern.jpg">
+        <div class="absolute inset-0 bg-dark-surface-container-lowest/45 pointer-events-none" aria-hidden="true"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-section md:py-20">
+          <div class="w-full flex flex-col gap-gutter-lg">
+            <div class="inline-flex items-center gap-gutter-sm self-start px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container/90 border border-dark-outline-variant">
+              <span class="w-2 h-2 rounded-full bg-brand-cyan"></span>
+              
+            </div>
+
+            <h1 class="font-display text-display-md-mobile md:text-display-md text-dark-on-surface" data-design-text-token="display-md">
+              차이나는 경험, <span class="text-brand-cyan">차근차근 교육</span> chAI Studio
+            </h1>
+
+            
+
+            
+          </div>
+        </div>
+      </section>
+
+      <!-- Portfolio Video Grid -->
+      <section class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-section">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl pb-gutter-lg border-b border-dark-outline-variant">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-brand-cyan" data-design-text-token="label-sm">SELECTED WORKS</span>
+            <h2 class="font-headline text-headline-lg text-dark-on-surface" data-design-text-token="headline-lg">AI Video &amp; Animation Portfolio</h2>
+          </div>
+          <div class="flex items-center gap-gutter-md">
+            <span id="video-count-badge" class="font-label text-label-sm text-dark-on-surface-variant px-gutter-md py-gutter-xs rounded bg-dark-surface-container border border-dark-outline-variant tabular-nums" data-design-text-token="label-sm">총 11개 작품</span>
+            <a href="../admin/Admin.html" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-brand-cyan hover:underline">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">tune</span>
+              <span data-design-text-token="label-sm">순서/영상 관리</span>
+            </a>
+          </div>
+        </div>
+
+        <div id="portfolio-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Populated by renderGrid() with real YouTube titles & thumbnails -->
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer Shell -->
+    <footer class="border-t border-dark-outline-variant bg-dark-surface-container-lowest">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">chAI Studio</span>
+          <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Mail: joakorea21@naver.com </p><div> Mobile: 010 4020 5005</div><p></p>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-md">
+          <a href="https://soomgo.com/profile/users/17695825?from=my_info_preview" target="_blank" rel="noopener noreferrer" class="font-label text-label-sm text-dark-on-surface-variant hover:text-brand-cyan transition-colors duration-state-change">프로필</a>
+          <span class="text-dark-outline-variant">/</span>
+          <a href="http://www.joakorea.co.kr/" target="_blank" rel="noopener noreferrer" class="font-label text-label-sm text-dark-on-surface-variant hover:text-brand-cyan transition-colors duration-state-change">조아코리아</a>
+          <span class="text-dark-outline-variant">/</span>
+          <a href="https://www.youtube.com/@joa_ani" target="_blank" rel="noopener noreferrer" class="font-label text-label-sm text-dark-on-surface-variant hover:text-brand-cyan transition-colors duration-state-change">YouTube</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- YouTube Video Player Modal -->
+  <dialog id="video-player-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="modal-video-title" class="bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant rounded-lg p-gutter-lg max-w-5xl w-[92vw] backdrop:bg-dark-surface-container-lowest/90">
+    <header class="flex items-start justify-between gap-gutter-md mb-gutter-md">
+      <div class="flex flex-col gap-gutter-xs">
+        <span id="modal-video-index" class="font-label text-label-sm text-brand-cyan" data-design-text-token="label-sm">WORK 01</span>
+        <h2 id="modal-video-title" class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">AI Video Production</h2>
+      </div>
+      <button type="button" onclick="closeVideoModal()" aria-label="Close dialog" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-10 h-10 rounded bg-dark-surface-container text-dark-on-surface border border-dark-outline-variant hover:border-brand-cyan hover:text-brand-cyan transition-colors duration-state-change cursor-pointer">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <div class="aspect-video w-full bg-dark-surface-container-lowest rounded-md overflow-hidden border border-dark-outline-variant mb-gutter-md">
+      <iframe id="youtube-iframe" class="w-full h-full" src title="chAI Studio YouTube Player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+    <footer class="flex items-center justify-between gap-gutter-md">
+      <a id="modal-youtube-link" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-brand-cyan hover:underline">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+        <span data-design-text-token="label-lg">YouTube에서 보기</span>
+      </a>
+      <button type="button" onclick="closeVideoModal()" class="px-gutter-lg py-gutter-sm rounded bg-dark-surface-container text-dark-on-surface border border-dark-outline-variant hover:border-brand-cyan font-label text-label-lg cursor-pointer">
+        <span data-design-text-token="label-lg">닫기</span>
+      </button>
+    </footer>
+  </dialog>
+
+  <script data-stitch-original-script="75a39d559eaf6634===../../images/yt_U9ZUWtdDu3w.jpg|||41d91bb97d56a69a===../../images/yt_PBlOImGazN4.jpg|||a082a6002693596c===../../images/yt_ubWfRifzBJs.jpg|||ae309819c5df2737===../../images/yt_6XF_0UE0JfQ.jpg|||694946eee3b88f63===../../images/yt_imdb131X3Pk.jpg|||b7e3ee6da8e7786c===../../images/yt_0XwbNM_809o.jpg|||7052f5309438fa49===../../images/yt_cKgCIiOKZts.jpg|||3a4e3f9ede061c87===../../images/yt_GnBMZnM3fkE.jpg|||23a20d6c562bfc35===../../images/yt_e6T9ewetjJM.jpg|||c40b9aad4fb5b146===../../images/yt_NOziHt5qopc.jpg|||322b0fb7ddd136ab===../../images/yt_Ad7nQIlc0yw.jpg|||f6bfc7b468ca9c36===../../images/reel_ai_cinema.jpg">
+    const DEFAULT_VIDEOS = [
+      { id: 'U9ZUWtdDu3w', url: 'https://youtu.be/U9ZUWtdDu3w', title: '모기기피제 의약외품 캠페인 광고 -식약처', category: 'Campaign', thumb: 'https://lh3.googleusercontent.com/aida/ALJJyrDvTvGNL1se2DYvaeyHw_Au-NlMUxs5JCnCghWdSsVBOTICpUyjnSFuAsDPxZiMWSto3nePp8_JIuQX8it8VdQw4A9rQL1dXaJkjul8aDQme3hpOoKh5KcY9p2DgwAUE7qIBb_EJhVWSK0oA_4FjaLmbVxAe14Zp9rR81kpfX9O-_SUr48CGoY29qmSSpirTCW_GxUpglcS9BXHw6Vz5-Q5vy13UMLncXw4wW0qYb-tqwwvV9OnIrYK5A', isShort: false },
+      { id: 'PBlOImGazN4', url: 'https://youtu.be/PBlOImGazN4', title: 'BC카드의 AI서비스 잇플소개 해외 공모전 출품작.', category: 'AI Brand Film', thumb: 'https://lh3.googleusercontent.com/aida/ALJJyrBLnnUhQbrs-hCAbDTF0Yq6TVTd-Lpo9pO_2DMhlbYJswX-AnLKG48nkB2nQobUC7eRr8nj0Ba5HBlRX1PTOLarEM_yozynhyM_91FD0ZsxdxgaTnfzrl6X-FSV8J-RstlDfdMyzaFpw-5EL6Vza790ugFz9PxgLZcCWYGCKV_VA3c1sZNbRm8xqxsOYnexdOmKzmLD332eZsMfDi1-_vkyGwF4VsrbMZteYwmZ45Uelocf0DtdwS5g', isShort: false },
+      { id: 'ubWfRifzBJs', url: 'https://youtu.be/ubWfRifzBJs', title: 'AI로 통째로 제작한 방한 보온 마스크 홈쇼핑 영상', category: 'AI Commercial', thumb: 'https://lh3.googleusercontent.com/aida/ALJJyrCX6f619bdh8ospT213V-15SmG1P1R2bZKtorntKdrbDik7GCM5ceKiV2QLxExrZpnQYj8DVEoreDj8u8CN1Wt5Kd_r8sNsTBoqUhbL9vuH8pzs54nT502eAENOO3NhLK0OMDa81oUpmMaloWyJTJUWdDlmHT6TeHWcMcgTMBYjIUAuTJoue42qAOX6x_3EZo1SWBTDFNDse2l21G_jcJQgdxzjFFfWkNWU0eEARP5snqfiXOUi97w1cg', isShort: false },
+      { id: '6XF_0UE0JfQ', url: 'https://youtu.be/6XF_0UE0JfQ', title: 'AI로 제작한 케이블 방송 네트워크 디자인 ishow', category: 'Broadcast Design', thumb: 'https://lh3.googleusercontent.com/aida/ALJJyrDqg1vTtkbv6mVPKTLV0CPK9511EFp2BBedQGGtdQxA_wFVKSa7uhqGp-RF4-hF91UNJjokwA0oU1vKo9OJMSoH4G8HOlxqL5mnyD5EO641sLG9mTTWEK7jOv24HgRyulZuVhBRlVYj-QpIfOfXGXhdwSo-_zf34430xLMz0CTb7axW3wozqTS_8jK_YXENYQjxonI_jWQXRbbpu1rEUqtk-AXco5m3DIdlwtHdX-iLcI7iPZE1NX4QyQ', isShort: false },
+      { id: 'imdb131X3Pk', url: 'https://youtu.be/imdb131X3Pk', title: '기업행사용 모션그래픽 타입', category: 'Motion Graphic', thumb: 'https://lh3.googleusercontent.com/aida/ALJJyrB0h67jhwqbOyH5-jnKN6V8BpXVA3Ra0MpMIUDoP-7xKAjt4MDjFDg-_AtBuG_eI03QOyE-NyNm_Mz8L3tLipyvuT9nfVmsCCih2ZCBxnwOVYoKdLsPNUVAiHAgJuaxysCeHCwkFfn09-L2oohwnISFiqox6aUegZfzB6TpV6XhjE9oQXWO38sS1bBOkpflSBj9U0lNs-907HCi8Q6n1gQG6qmkCbkbccZSg9VcX6JS0jBGoJX94pvaIw', isShort: false },
+      { id: '0XwbNM_809o', url: 'https://youtu.be/0XwbNM_809o', title: '유아용 손씻기 애니메이션', category: '3D Animation', thumb: 'https://lh3.googleusercontent.com/aida/ALJJyrBAy5lfpS1MiUhjbnMWDbGGH4JPWPmgJaRkGhkUMrha6jCrtMzAO5E704QHI1z0MJn2Rr0CeQVErd4GUqnis6I6kZ5VjhbpHs6KYAL9tcm29_J0l97MQawbIjAYoAQW4WCW0qOaurvfyKr9j9_vUvcRVzajfW_kq1snbpf8S16Kna_Mg6AVegqhFNfhl7S3FddtlKZu8xLq_Du-ETUCitEWa7TnBqpD5VyQACzJ1LM6-wjyJLdJs9_O', isShort: false },
+      { id: 'cKgCIiOKZts', url: 'https://youtu.be/cKgCIiOKZts', title: '방송사 네트워크 디자인 영상. AI제작.', category: 'Network Design', thumb: 'https://lh3.googleusercontent.com/aida/ALJJyrAkxBlB-t0nOd_kD_wrfXZdBUxRpM_BvrfrflcK5n23WWPtbaBufyfodE4BilZsjIbZ4FHqcXilbOlFDd4FI1hT6UpeWO-8_2xY9tBv049sy7rsxN3ThFAr4mtufFM-bdXdVG0fw2JNiFiLikHWOxnqbeUKxJcXt6UNm9d84B7HEp7aFOADmK7y6OCbktnlu1LBA3MzernZimecBV0LtZhF2Su8UrwlnAGjFJX8xXi4SycnH5VBUd82iA', isShort: false },
+      { id: 'GnBMZnM3fkE', url: 'https://youtu.be/GnBMZnM3fkE', title: '3D 애니메이션 스타일로 제작한 캠페인 홍보 뮤직비디오', category: '3D Music Video', thumb: 'https://lh3.googleusercontent.com/aida/ALJJyrDv8_2vFNf7oTJ9WzUWChSB8Wv2S9HTgxqO1ALr96unp6EL_PigVjS_RgJjbk3-I2Vc6YnjGGJPFMcx054cnSEqeomRvuF4PA8bdfIIy6qBxUe7oIg-_1nbXJO9r_s9IzHYQ_PEZAQPAJ_SLq_nvXIlWr-P6E4Kzx_D93cuIa2fIzydze-DHzaeQYPKP4NRxEZEI1ao17_FXTKsOu3XwM1S3vZNeZv_CMhV_f70n6bK69Axhfp4st60', isShort: false },
+      { id: 'e6T9ewetjJM', url: 'https://youtu.be/e6T9ewetjJM', title: '홈쇼핑 방송을 통째로 AI 제작. 풀버전 중 일부.', category: 'AI Homeshopping', thumb: 'https://lh3.googleusercontent.com/aida/ALJJyrB2SOgh4SQ95Y8D71QuaVst9mQxTJDRRHMVsGJ5x6GbH6S8b445vPZEEmxpuTDEG21Ls8Gt1MMILWzjp6FctTcXYSJW2Rke9QV5xcgn_d_dGIygYBjiaQrppyhxaP9hBfBX8Q9zn3sLk-2JEBMtg33xsTPJ3WhFn1i6VfBc51pwaEBeprPjpQYr1KMUw8HgcgWy03xM8t6qmgmFstsqvmiRqki4s--TS2_03-8Xq0WUEVSPFPIZctUk', isShort: false },
+      { id: 'NOziHt5qopc', url: 'https://youtu.be/NOziHt5qopc', title: 'AI활용 역사물 애니메이션, 해병대 7대전투사 제작 중 일부', category: 'AI History', thumb: 'https://lh3.googleusercontent.com/aida/ALJJyrBMx_BcquyZe6zx9OdH06FCUJFJ0Kpd0NlwsbZbhvvu1vzM-Z9VYpoLWibyr0ayDVbYlmhyTVsUTyCNRa2ytugZo7U3PgWC9Bsif3OdaWEJZbaJK0isp23rR2fXgMIJuz3icmVDz86_NW-mMKte-zE_PEe1p5DiUddJJWXKpxT7bVH6tXA8ejfY0ygb02Gi3lLWFHiB5dolOI-OuTwwc-1ZA_77ULTBBoxv06toc3SeqpEL5LdpH2sblA', isShort: false },
+      { id: 'Ad7nQIlc0yw', url: 'https://youtube.com/shorts/Ad7nQIlc0yw?feature=share', title: 'AI로 제작한 패션회사 숏폼광고', category: 'SHORTS', thumb: 'https://lh3.googleusercontent.com/aida/ALJJyrCOTzL-wKVUnbATFjT-03wXubx4cqGsynE3fzPShsZ7dFvKukv9FLe7IS82BcaWQGmPhybzHrN_t0_yu3Su8BsGb3lF_gjEsJ09SgVCU_W4WE2y3wforVSGY15fQPjpEW00MHSvtodREqov1yiIqBxgl6UBV2K8v7etK8Zt__IVX8POlWYwAkSX3IFCmeq---26s2nsbqYbpN0-qc2yvmoUW4NDmJIx_jqXYRb8dE8PEALrHO0QsijFhw', isShort: true }
+    ];
+
+    function loadVideos() {
+      try {
+        const saved = localStorage.getItem('chai_portfolio_videos_v2');
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          if (Array.isArray(parsed) && parsed.length > 0) return parsed;
+        }
+      } catch (e) {}
+      return DEFAULT_VIDEOS;
+    }
+
+    let portfolioVideos = loadVideos();
+
+    function renderGrid() {
+      const grid = document.getElementById('portfolio-grid');
+      const countBadge = document.getElementById('video-count-badge');
+      if (countBadge) countBadge.textContent = `총 ${portfolioVideos.length}개 작품`;
+
+      grid.innerHTML = portfolioVideos.map((video, idx) => {
+        const num = String(idx + 1).padStart(2, '0');
+        const thumb = video.thumb || 'https://lh3.googleusercontent.com/aida/ALJJyrCacHUvRuevMFIcz6mBP7qUvMWgzkT8tgTYVBjiSs18MrjJvxTxVEs7GSItiicYOLVXZHQmoIyu_OVIZ384C1JqfChRu1xp03IYiAM3Zv3oXTBm9JxRxUiLOMZZcOD75fCT7km0WVBCEWDQCvSNZzLTS_jycVFnEkRQCJUbDDwtdVTwIJc1uzrzX0PDFoZhF6VLARdnG1t1f6P0qh-rP_56cFjPf8acZoJ5NtLQuEi4hlnI2kjRTyF1PQ';
+        return `
+          <article
+            role="button"
+            tabindex="0"
+            onclick="openVideoModal(portfolioVideos[${idx}], ${idx})"
+            onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openVideoModal(portfolioVideos[${idx}], ${idx});}"
+            data-component-id="card-interactive"
+            data-component-type="card"
+            data-component-variant="interactive"
+            class="group h-full bg-dark-surface-container border border-dark-outline-variant hover:border-brand-cyan rounded-md overflow-hidden flex flex-col transition-colors duration-state-change cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
+          >
+            <div class="aspect-video bg-dark-surface-container-lowest relative overflow-hidden">
+              <img src="${thumb}" alt="${video.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter">
+              <div class="absolute inset-0 bg-dark-surface-container-lowest/35 group-hover:bg-dark-surface-container-lowest/15 transition-colors duration-state-change flex items-center justify-center">
+                <span class="w-12 h-12 rounded-full bg-dark-surface-container-lowest/85 border border-brand-cyan/60 flex items-center justify-center text-brand-cyan group-hover:bg-dark-primary-container group-hover:text-dark-on-primary-container transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-headline-md" aria-hidden="true">play_arrow</span>
+                </span>
+              </div>
+              <div class="absolute top-gutter-sm left-gutter-sm px-gutter-sm py-gutter-xs rounded bg-dark-surface-container-lowest/85 border border-dark-outline-variant">
+                <span class="font-label text-label-sm text-brand-cyan tabular-nums" data-design-text-token="label-sm">${num}</span>
+              </div>
+              <div class="absolute top-gutter-sm right-gutter-sm px-gutter-sm py-gutter-xs rounded bg-dark-surface-container-lowest/85 border border-dark-outline-variant">
+                <span class="font-label text-label-sm text-dark-on-surface" data-design-text-token="label-sm">${video.isShort ? 'SHORTS' : (video.category || 'VIDEO')}</span>
+              </div>
+            </div>
+            <div class="p-gutter-lg flex flex-col justify-between gap-gutter-sm flex-1">
+              <h3 class="font-headline text-title-lg text-dark-on-surface group-hover:text-brand-cyan transition-colors duration-state-change" data-design-text-token="title-lg">${video.title}</h3>
+              <div class="flex items-center justify-between pt-gutter-sm border-t border-dark-outline-variant/60">
+                <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">YouTube · ${video.id}</span>
+                <span class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-brand-cyan" data-design-text-token="label-sm">
+                  재생하기 <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </span>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function openVideoModal(video, idx = 0) {
+      if (!video) return;
+      const dialog = document.getElementById('video-player-modal');
+      const iframe = document.getElementById('youtube-iframe');
+      const titleEl = document.getElementById('modal-video-title');
+      const indexEl = document.getElementById('modal-video-index');
+      const linkEl = document.getElementById('modal-youtube-link');
+
+      indexEl.textContent = `WORK ${String(idx + 1).padStart(2, '0')} · ${video.category || 'AI VIDEO'}`;
+      titleEl.textContent = video.title;
+      linkEl.href = video.url;
+      iframe.src = `https://www.youtube.com/embed/${video.id}?autoplay=1&rel=0`;
+      dialog.showModal();
+    }
+
+    function closeVideoModal() {
+      const dialog = document.getElementById('video-player-modal');
+      const iframe = document.getElementById('youtube-iframe');
+      iframe.src = '';
+      dialog.close();
+    }
+
+    renderGrid();
+  </script>
+
+
+<whale-quicksearch translate="no" style="visibility: visible;"></whale-quicksearch><whale-quicksearch translate="no" style="visibility: visible;"></whale-quicksearch></body></html>

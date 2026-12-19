@@ -1,0 +1,8 @@
+{
+  "name": "chAI Studio",
+  "description": "차이나는 경험, 차근차근 교육 — chAI Studio AI Video & Animation Portfolio",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

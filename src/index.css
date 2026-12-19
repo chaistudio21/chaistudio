@@ -1,0 +1,78 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-brand-blue: #0066FF;
+  --color-brand-cyan: #00F0FF;
+  --color-success: #10B981;
+  --color-warning: #F59E0B;
+
+  --color-dark-primary: #B3C5FF;
+  --color-dark-on-primary: #002B75;
+  --color-dark-primary-container: #0066FF;
+  --color-dark-on-primary-container: #F8F7FF;
+  --color-dark-secondary: #B3C5FF;
+  --color-dark-on-secondary: #0A2C6E;
+  --color-dark-secondary-container: #284386;
+  --color-dark-on-secondary-container: #9AB3FD;
+  --color-dark-tertiary: #FFB59D;
+  --color-dark-on-tertiary: #5D1900;
+  --color-dark-tertiary-container: #CC4204;
+  --color-dark-on-tertiary-container: #FFF6F4;
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-error-container: #93000A;
+  --color-dark-on-error-container: #FFDAD6;
+
+  --color-dark-background: #10131C;
+  --color-dark-on-background: #E1E2EE;
+  --color-dark-surface: #10131C;
+  --color-dark-surface-dim: #10131C;
+  --color-dark-surface-bright: #363943;
+  --color-dark-surface-container-lowest: #0B0E16;
+  --color-dark-surface-container-low: #191B24;
+  --color-dark-surface-container: #1D1F28;
+  --color-dark-surface-container-high: #272A33;
+  --color-dark-surface-container-highest: #32343E;
+  --color-dark-on-surface: #E1E2EE;
+  --color-dark-surface-variant: #424656;
+  --color-dark-on-surface-variant: #C2C6D8;
+  --color-dark-outline: #8C90A1;
+  --color-dark-outline-variant: #424656;
+  --color-dark-inverse-surface: #E1E2EE;
+  --color-dark-inverse-on-surface: #2E303A;
+  --color-dark-inverse-primary: #0054D6;
+
+  --font-display: "Space Grotesk", "Noto Sans KR", sans-serif;
+  --font-headline: "Space Grotesk", "Noto Sans KR", sans-serif;
+  --font-title: "Space Grotesk", "Noto Sans KR", sans-serif;
+  --font-body: "Ubuntu", "Noto Sans KR", sans-serif;
+  --font-label: "Space Mono", "Noto Sans KR", monospace;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: var(--color-dark-surface);
+    color: var(--color-dark-on-surface);
+    font-family: var(--font-body);
+  }
+}
+
+.studio-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(66, 70, 86, 0.22) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(66, 70, 86, 0.22) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

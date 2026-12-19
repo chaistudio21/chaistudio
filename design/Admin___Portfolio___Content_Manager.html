@@ -1,0 +1,626 @@
+<!DOCTYPE html><html lang="ko" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin — chAI Studio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="274143dc537799bc===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-blue': '#0066FF',
+        'brand-cyan': '#00F0FF',
+        'success': '#10B981',
+        'warning': '#F59E0B',
+        'light-primary': '#0050CB',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0066FF',
+        'light-on-primary-container': '#F8F7FF',
+        'light-secondary': '#425CA0',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#9BB4FE',
+        'light-on-secondary-container': '#294487',
+        'light-tertiary': '#A33200',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#CC4204',
+        'light-on-tertiary-container': '#FFF6F4',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#191B24',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D8D9E6',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F3FF',
+        'light-surface-container': '#ECEDFA',
+        'light-surface-container-high': '#E6E7F4',
+        'light-surface-container-highest': '#E1E2EE',
+        'light-on-surface': '#191B24',
+        'light-surface-variant': '#DEE2F5',
+        'light-on-surface-variant': '#424656',
+        'light-outline': '#727687',
+        'light-outline-variant': '#C2C6D8',
+        'light-inverse-surface': '#2E303A',
+        'light-inverse-on-surface': '#EFF0FD',
+        'light-inverse-primary': '#B3C5FF',
+        'dark-primary': '#B3C5FF',
+        'dark-on-primary': '#002B75',
+        'dark-primary-container': '#0066FF',
+        'dark-on-primary-container': '#F8F7FF',
+        'dark-secondary': '#B3C5FF',
+        'dark-on-secondary': '#0A2C6E',
+        'dark-secondary-container': '#284386',
+        'dark-on-secondary-container': '#9AB3FD',
+        'dark-tertiary': '#FFB59D',
+        'dark-on-tertiary': '#5D1900',
+        'dark-tertiary-container': '#CC4204',
+        'dark-on-tertiary-container': '#FFF6F4',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#10131C',
+        'dark-on-background': '#E1E2EE',
+        'dark-surface': '#10131C',
+        'dark-surface-dim': '#10131C',
+        'dark-surface-bright': '#363943',
+        'dark-surface-container-lowest': '#0B0E16',
+        'dark-surface-container-low': '#191B24',
+        'dark-surface-container': '#1D1F28',
+        'dark-surface-container-high': '#272A33',
+        'dark-surface-container-highest': '#32343E',
+        'dark-on-surface': '#E1E2EE',
+        'dark-surface-variant': '#424656',
+        'dark-on-surface-variant': '#C2C6D8',
+        'dark-outline': '#8C90A1',
+        'dark-outline-variant': '#424656',
+        'dark-inverse-surface': '#E1E2EE',
+        'dark-inverse-on-surface': '#2E303A',
+        'dark-inverse-primary': '#0054D6',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Ubuntu"', 'sans-serif'],
+        'label': ['"Space Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&amp;family=Space+Grotesk:wght@500;600;700&amp;family=Space+Mono:wght@400;700&amp;family=Ubuntu:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-dark-surface">
+
+    <!-- Shared Header Shell -->
+    <header class="sticky top-0 z-40 bg-dark-surface-container-lowest/95 border-b border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-lg md:gap-gutter-xl">
+          <a href="../portfolio/Portfolio.html" class="flex items-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan rounded">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAdo3ikEjojcKToSqt5TvtieHbR1Xs64KBJrrLXWks5dgyw5rpg0u2H7PjMRG4KboTgI8HLbvxb6mfhF0H6B3YspRHmrbthXweDwf4-v1hf-YhuqGxS7XHWbQlq61bp3677LHMQxJ02vuUE7YJ8k98fQC2vMwBhIMVjV7cVr5vygc6DnubsPxYDgvpeTwuBJVZwB5PYF6GhyCpxqCV9XgYb0l36gqCzP-WZpEj_wp2s1cS8gkKHqMM17eWp" alt="chAI Studio 로고" class="h-11 w-auto object-contain rounded-sm border border-dark-outline-variant" data-stitch-original-src="54dcc9898fdedc41===../../images/chai-logo-cropped.png">
+          </a>
+
+          <nav aria-label="Primary Navigation" class="flex items-center gap-gutter-sm md:gap-gutter-md">
+            <a href="../studio/ChaiStudio.html" class="px-gutter-md py-gutter-sm rounded font-headline uppercase tracking-wider text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">CHAI STUDIO</span>
+            </a>
+            <a href="../portfolio/Portfolio.html" class="px-gutter-md py-gutter-sm rounded font-headline uppercase tracking-wider text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">PORTFOLIO</span>
+            </a>
+            <a href="../contact/Contact.html" class="px-gutter-md py-gutter-sm rounded font-headline uppercase tracking-wider text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">CONTACT</span>
+            </a>
+          </nav>
+        </div>
+
+        <a href="../admin/Admin.html" aria-current="page" aria-label="관리자 페이지" title="Admin" class="inline-flex items-center justify-center w-8 h-8 rounded bg-dark-surface-container-high border border-brand-cyan/40 text-brand-cyan font-headline uppercase text-label-sm transition-colors duration-state-change">
+          <span data-design-text-token="label-sm">A</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-lg md:px-page-margin py-section">
+
+      <!-- Password Gate Card -->
+      <section id="admin-auth-gate" class="max-w-md mx-auto my-gutter-xl">
+        <form onsubmit="handleAdminLogin(event)" class="bg-dark-surface-container border border-dark-outline-variant rounded-lg p-gutter-xl flex flex-col gap-gutter-lg">
+          <div class="flex items-center gap-gutter-md">
+            <div class="w-12 h-12 rounded bg-dark-surface-container-high border border-brand-cyan/40 flex items-center justify-center text-brand-cyan">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">admin_panel_settings</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-label text-label-sm text-brand-cyan" data-design-text-token="label-sm">ADMIN ACCESS</span>
+              <h1 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">관리자 비밀번호 접속</h1>
+            </div>
+          </div>
+
+          <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+            Portfolio 영상 추가·순서 변경 및 chAI Studio / Contact 메뉴 내용을 수시로 업데이트할 수 있습니다.
+          </p>
+
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="password" class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">관리자 비밀번호</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined absolute left-gutter-md text-dark-outline pointer-events-none" aria-hidden="true">key</span>
+              <input id="admin-password-input" type="password" autocomplete="current-password" placeholder="비밀번호 입력 (데모: chai2026)" class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant pl-10 pr-gutter-md py-gutter-sm text-body-md text-dark-on-surface placeholder-dark-outline focus:border-brand-cyan focus:ring-1 focus:ring-brand-cyan focus:outline-none">
+            </div>
+            <span id="auth-error-msg" role="alert" class="font-body text-body-md text-dark-error hidden" data-design-text-token="body-md">비밀번호가 일치하지 않습니다. (데모: chai2026)</span>
+          </label>
+
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <button type="button" onclick="quickDemoUnlock()" class="px-gutter-md py-gutter-sm rounded bg-dark-surface-container-high border border-dark-outline-variant hover:border-brand-cyan font-label text-label-sm text-dark-on-surface-variant cursor-pointer">
+              데모 접속
+            </button>
+            <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-dark-primary-container text-dark-on-primary-container hover:bg-brand-blue font-label text-label-lg cursor-pointer">
+              <span data-design-text-token="label-lg">관리자 접속</span>
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <!-- Admin Dashboard (Unlocked State) -->
+      <section id="admin-dashboard" class="hidden flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md pb-gutter-lg border-b border-dark-outline-variant">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-brand-cyan" data-design-text-token="label-sm">CONTENT MANAGEMENT SYSTEM</span>
+            <h1 class="font-headline text-headline-lg text-dark-on-surface" data-design-text-token="headline-lg">chAI Studio 통합 관리자</h1>
+          </div>
+          <div class="flex items-center gap-gutter-sm">
+            <a href="../portfolio/Portfolio.html" class="px-gutter-md py-gutter-sm rounded bg-dark-surface-container border border-dark-outline-variant hover:border-brand-cyan font-label text-label-lg text-dark-on-surface">
+              Portfolio 확인
+            </a>
+            <button type="button" onclick="lockAdmin()" class="px-gutter-md py-gutter-sm rounded bg-dark-surface-container-high border border-dark-outline-variant hover:border-dark-error font-label text-label-lg text-dark-on-surface-variant cursor-pointer">
+              잠금 (로그아웃)
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <!-- Left: Portfolio Video Manager (Add + Reorder) -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <!-- Add New Video Form -->
+            <form onsubmit="addVideo(event)" class="bg-dark-surface-container border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <h2 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">새 YouTube 영상 추가</h2>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">YouTube URL</span>
+                  <input id="new-video-url" type="url" required placeholder="https://youtu.be/..." class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-gutter-sm text-body-md text-dark-on-surface placeholder-dark-outline focus:border-brand-cyan focus:ring-1 focus:ring-brand-cyan focus:outline-none">
+                </label>
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">작품 제목</span>
+                  <input id="new-video-title" type="text" required placeholder="예: AI 브랜드 필름 12" class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-gutter-sm text-body-md text-dark-on-surface placeholder-dark-outline focus:border-brand-cyan focus:ring-1 focus:ring-brand-cyan focus:outline-none">
+                </label>
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">썸네일 URL (비워두면 유튜브 썸네일 자동 적용)</span>
+                  <input id="new-video-thumb-url" type="text" placeholder="https://... 또는 비워두기" class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-gutter-sm text-body-md text-dark-on-surface placeholder-dark-outline focus:border-brand-cyan focus:ring-1 focus:ring-brand-cyan focus:outline-none">
+                </label>
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">또는 썸네일 이미지 직접 업로드</span>
+                  <input id="new-video-thumb-file" type="file" accept="image/*" class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-sm py-gutter-xs text-body-md text-dark-on-surface-variant file:mr-gutter-sm file:px-gutter-sm file:py-gutter-xs file:rounded file:border-0 file:bg-dark-surface-container-high file:text-dark-on-surface">
+                </label>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-md">
+                <span id="video-save-msg" class="font-label text-label-sm text-success hidden" data-design-text-token="label-sm">저장되었습니다.</span>
+                <button type="submit" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="ml-auto inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded bg-dark-primary-container text-dark-on-primary-container hover:bg-brand-blue font-label text-label-lg cursor-pointer">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_circle</span>
+                  <span data-design-text-token="label-lg">새 영상 추가</span>
+                </button>
+              </div>
+            </form>
+
+            <!-- Reorderable Video List -->
+            <div class="bg-dark-surface-container border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <h2 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">노출 순서 변경 및 목록 관리</h2>
+                <span class="font-label text-label-sm text-brand-cyan" data-design-text-token="label-sm">위/아래 버튼으로 순서 즉시 반영</span>
+              </div>
+              <div id="admin-video-list" class="flex flex-col gap-gutter-sm">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Studio & Contact Content Editor -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <form onsubmit="saveStudioContent(event)" class="bg-dark-surface-container border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <h2 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">chAI Studio 메뉴 수시 업데이트</h2>
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">메인 타이틀</span>
+                <input id="edit-studio-headline" type="text" value="20년 경력의 애니메이션 제작사 대표가 만든 chAI Studio입니다." class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-gutter-sm text-body-md text-dark-on-surface focus:border-brand-cyan focus:ring-1 focus:ring-brand-cyan focus:outline-none">
+              </label>
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">소개 문구</span>
+                <textarea id="edit-studio-desc" rows="3" class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-gutter-sm text-body-md text-dark-on-surface focus:border-brand-cyan focus:ring-1 focus:ring-brand-cyan focus:outline-none">1천편이 넘는 제작 경험과 첨단 AI기술 도입과 활용으로 업계 선두적인 역할을 수행하고 있으며 사회 많은 곳에서 강의와 제작을 필요로 하고 있기에 본 사이트를 운영하고 있습니다.</textarea>
+              </label>
+              <div class="grid grid-cols-2 gap-gutter-sm">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">애니메이션 제작</span>
+                  <input id="edit-stat-1" type="text" value="1,000+" class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-gutter-sm text-body-md text-dark-on-surface tabular-nums">
+                </label>
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">강의 경험</span>
+                  <input id="edit-stat-2" type="text" value="100+" class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-gutter-sm text-body-md text-dark-on-surface tabular-nums">
+                </label>
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">AI영상 제작</span>
+                  <input id="edit-stat-3" type="text" value="150+" class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-gutter-sm text-body-md text-dark-on-surface tabular-nums">
+                </label>
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">숨고 AI 분야</span>
+                  <input id="edit-stat-4" type="text" value="10%" class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-gutter-sm text-body-md text-dark-on-surface tabular-nums">
+                </label>
+              </div>
+              <div class="flex items-center justify-between pt-gutter-xs">
+                <span id="studio-save-msg" class="font-label text-label-sm text-success hidden" data-design-text-token="label-sm">반영되었습니다.</span>
+                <button type="submit" class="ml-auto px-gutter-lg py-gutter-sm rounded bg-dark-primary-container text-dark-on-primary-container hover:bg-brand-blue font-label text-label-lg cursor-pointer">
+                  chAI Studio 저장
+                </button>
+              </div>
+            </form>
+
+            <form onsubmit="saveContactContent(event)" class="bg-dark-surface-container border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <h2 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Contact 메뉴 수시 업데이트</h2>
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">이메일</span>
+                <input id="edit-contact-email" type="email" value="joakorea21@naver.com" class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-gutter-sm text-body-md text-dark-on-surface focus:border-brand-cyan focus:ring-1 focus:ring-brand-cyan focus:outline-none">
+              </label>
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">연락처</span>
+                <input id="edit-contact-phone" type="text" value="010 4020 5005" class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-gutter-sm text-body-md text-dark-on-surface tabular-nums focus:border-brand-cyan focus:ring-1 focus:ring-brand-cyan focus:outline-none">
+              </label>
+              <div class="flex items-center justify-between pt-gutter-xs">
+                <span id="contact-save-msg" class="font-label text-label-sm text-success hidden" data-design-text-token="label-sm">반영되었습니다.</span>
+                <button type="submit" class="ml-auto px-gutter-lg py-gutter-sm rounded bg-dark-surface-container-high border border-dark-outline-variant hover:border-brand-cyan text-dark-on-surface font-label text-label-lg cursor-pointer">
+                  Contact 저장
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer Shell -->
+    <footer class="border-t border-dark-outline-variant bg-dark-surface-container-lowest">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">chAI Studio</span>
+          <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Mail: joakorea21@naver.com</p>
+          <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Mobile: 010 4020 5005</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-md">
+          <a href="https://soomgo.com/profile/users/17695825?from=my_info_preview" target="_blank" rel="noopener noreferrer" class="font-label text-label-sm text-dark-on-surface-variant hover:text-brand-cyan transition-colors duration-state-change">프로필</a>
+          <span class="text-dark-outline-variant">/</span>
+          <a href="http://www.joakorea.co.kr/" target="_blank" rel="noopener noreferrer" class="font-label text-label-sm text-dark-on-surface-variant hover:text-brand-cyan transition-colors duration-state-change">조아코리아</a>
+          <span class="text-dark-outline-variant">/</span>
+          <a href="https://www.youtube.com/@joa_ani" target="_blank" rel="noopener noreferrer" class="font-label text-label-sm text-dark-on-surface-variant hover:text-brand-cyan transition-colors duration-state-change">YouTube</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script data-stitch-original-script="75a39d559eaf6634===../../images/yt_U9ZUWtdDu3w.jpg|||41d91bb97d56a69a===../../images/yt_PBlOImGazN4.jpg|||a082a6002693596c===../../images/yt_ubWfRifzBJs.jpg|||ae309819c5df2737===../../images/yt_6XF_0UE0JfQ.jpg|||694946eee3b88f63===../../images/yt_imdb131X3Pk.jpg|||b7e3ee6da8e7786c===../../images/yt_0XwbNM_809o.jpg|||7052f5309438fa49===../../images/yt_cKgCIiOKZts.jpg|||3a4e3f9ede061c87===../../images/yt_GnBMZnM3fkE.jpg|||23a20d6c562bfc35===../../images/yt_e6T9ewetjJM.jpg|||c40b9aad4fb5b146===../../images/yt_NOziHt5qopc.jpg|||322b0fb7ddd136ab===../../images/yt_Ad7nQIlc0yw.jpg">
+    const STORAGE_KEY = 'chai_portfolio_videos_v2';
+    const DEFAULT_VIDEOS = [
+      { id: 'U9ZUWtdDu3w', url: 'https://youtu.be/U9ZUWtdDu3w', title: '모기기피제 의약외품 캠페인 광고 -식약처', category: 'Campaign', thumb: 'https://lh3.googleusercontent.com/aida/ALJJyrDvTvGNL1se2DYvaeyHw_Au-NlMUxs5JCnCghWdSsVBOTICpUyjnSFuAsDPxZiMWSto3nePp8_JIuQX8it8VdQw4A9rQL1dXaJkjul8aDQme3hpOoKh5KcY9p2DgwAUE7qIBb_EJhVWSK0oA_4FjaLmbVxAe14Zp9rR81kpfX9O-_SUr48CGoY29qmSSpirTCW_GxUpglcS9BXHw6Vz5-Q5vy13UMLncXw4wW0qYb-tqwwvV9OnIrYK5A', isShort: false },
+      { id: 'PBlOImGazN4', url: 'https://youtu.be/PBlOImGazN4', title: 'BC카드의 AI서비스 잇플소개 해외 공모전 출품작.', category: 'AI Brand Film', thumb: 'https://lh3.googleusercontent.com/aida/ALJJyrBLnnUhQbrs-hCAbDTF0Yq6TVTd-Lpo9pO_2DMhlbYJswX-AnLKG48nkB2nQobUC7eRr8nj0Ba5HBlRX1PTOLarEM_yozynhyM_91FD0ZsxdxgaTnfzrl6X-FSV8J-RstlDfdMyzaFpw-5EL6Vza790ugFz9PxgLZcCWYGCKV_VA3c1sZNbRm8xqxsOYnexdOmKzmLD332eZsMfDi1-_vkyGwF4VsrbMZteYwmZ45Uelocf0DtdwS5g', isShort: false },
+      { id: 'ubWfRifzBJs', url: 'https://youtu.be/ubWfRifzBJs', title: 'AI로 통째로 제작한 방한 보온 마스크 홈쇼핑 영상', category: 'AI Commercial', thumb: 'https://lh3.googleusercontent.com/aida/ALJJyrCX6f619bdh8ospT213V-15SmG1P1R2bZKtorntKdrbDik7GCM5ceKiV2QLxExrZpnQYj8DVEoreDj8u8CN1Wt5Kd_r8sNsTBoqUhbL9vuH8pzs54nT502eAENOO3NhLK0OMDa81oUpmMaloWyJTJUWdDlmHT6TeHWcMcgTMBYjIUAuTJoue42qAOX6x_3EZo1SWBTDFNDse2l21G_jcJQgdxzjFFfWkNWU0eEARP5snqfiXOUi97w1cg', isShort: false },
+      { id: '6XF_0UE0JfQ', url: 'https://youtu.be/6XF_0UE0JfQ', title: 'AI로 제작한 케이블 방송 네트워크 디자인 ishow', category: 'Broadcast Design', thumb: 'https://lh3.googleusercontent.com/aida/ALJJyrDqg1vTtkbv6mVPKTLV0CPK9511EFp2BBedQGGtdQxA_wFVKSa7uhqGp-RF4-hF91UNJjokwA0oU1vKo9OJMSoH4G8HOlxqL5mnyD5EO641sLG9mTTWEK7jOv24HgRyulZuVhBRlVYj-QpIfOfXGXhdwSo-_zf34430xLMz0CTb7axW3wozqTS_8jK_YXENYQjxonI_jWQXRbbpu1rEUqtk-AXco5m3DIdlwtHdX-iLcI7iPZE1NX4QyQ', isShort: false },
+      { id: 'imdb131X3Pk', url: 'https://youtu.be/imdb131X3Pk', title: '기업행사용 모션그래픽 타입', category: 'Motion Graphic', thumb: 'https://lh3.googleusercontent.com/aida/ALJJyrB0h67jhwqbOyH5-jnKN6V8BpXVA3Ra0MpMIUDoP-7xKAjt4MDjFDg-_AtBuG_eI03QOyE-NyNm_Mz8L3tLipyvuT9nfVmsCCih2ZCBxnwOVYoKdLsPNUVAiHAgJuaxysCeHCwkFfn09-L2oohwnISFiqox6aUegZfzB6TpV6XhjE9oQXWO38sS1bBOkpflSBj9U0lNs-907HCi8Q6n1gQG6qmkCbkbccZSg9VcX6JS0jBGoJX94pvaIw', isShort: false },
+      { id: '0XwbNM_809o', url: 'https://youtu.be/0XwbNM_809o', title: '유아용 손씻기 애니메이션', category: '3D Animation', thumb: 'https://lh3.googleusercontent.com/aida/ALJJyrBAy5lfpS1MiUhjbnMWDbGGH4JPWPmgJaRkGhkUMrha6jCrtMzAO5E704QHI1z0MJn2Rr0CeQVErd4GUqnis6I6kZ5VjhbpHs6KYAL9tcm29_J0l97MQawbIjAYoAQW4WCW0qOaurvfyKr9j9_vUvcRVzajfW_kq1snbpf8S16Kna_Mg6AVegqhFNfhl7S3FddtlKZu8xLq_Du-ETUCitEWa7TnBqpD5VyQACzJ1LM6-wjyJLdJs9_O', isShort: false },
+      { id: 'cKgCIiOKZts', url: 'https://youtu.be/cKgCIiOKZts', title: '방송사 네트워크 디자인 영상. AI제작.', category: 'Network Design', thumb: 'https://lh3.googleusercontent.com/aida/ALJJyrAkxBlB-t0nOd_kD_wrfXZdBUxRpM_BvrfrflcK5n23WWPtbaBufyfodE4BilZsjIbZ4FHqcXilbOlFDd4FI1hT6UpeWO-8_2xY9tBv049sy7rsxN3ThFAr4mtufFM-bdXdVG0fw2JNiFiLikHWOxnqbeUKxJcXt6UNm9d84B7HEp7aFOADmK7y6OCbktnlu1LBA3MzernZimecBV0LtZhF2Su8UrwlnAGjFJX8xXi4SycnH5VBUd82iA', isShort: false },
+      { id: 'GnBMZnM3fkE', url: 'https://youtu.be/GnBMZnM3fkE', title: '3D 애니메이션 스타일로 제작한 캠페인 홍보 뮤직비디오', category: '3D Music Video', thumb: 'https://lh3.googleusercontent.com/aida/ALJJyrDv8_2vFNf7oTJ9WzUWChSB8Wv2S9HTgxqO1ALr96unp6EL_PigVjS_RgJjbk3-I2Vc6YnjGGJPFMcx054cnSEqeomRvuF4PA8bdfIIy6qBxUe7oIg-_1nbXJO9r_s9IzHYQ_PEZAQPAJ_SLq_nvXIlWr-P6E4Kzx_D93cuIa2fIzydze-DHzaeQYPKP4NRxEZEI1ao17_FXTKsOu3XwM1S3vZNeZv_CMhV_f70n6bK69Axhfp4st60', isShort: false },
+      { id: 'e6T9ewetjJM', url: 'https://youtu.be/e6T9ewetjJM', title: '홈쇼핑 방송을 통째로 AI 제작. 풀버전 중 일부.', category: 'AI Homeshopping', thumb: 'https://lh3.googleusercontent.com/aida/ALJJyrB2SOgh4SQ95Y8D71QuaVst9mQxTJDRRHMVsGJ5x6GbH6S8b445vPZEEmxpuTDEG21Ls8Gt1MMILWzjp6FctTcXYSJW2Rke9QV5xcgn_d_dGIygYBjiaQrppyhxaP9hBfBX8Q9zn3sLk-2JEBMtg33xsTPJ3WhFn1i6VfBc51pwaEBeprPjpQYr1KMUw8HgcgWy03xM8t6qmgmFstsqvmiRqki4s--TS2_03-8Xq0WUEVSPFPIZctUk', isShort: false },
+      { id: 'NOziHt5qopc', url: 'https://youtu.be/NOziHt5qopc', title: 'AI활용 역사물 애니메이션, 해병대 7대전투사 제작 중 일부', category: 'AI History', thumb: 'https://lh3.googleusercontent.com/aida/ALJJyrBMx_BcquyZe6zx9OdH06FCUJFJ0Kpd0NlwsbZbhvvu1vzM-Z9VYpoLWibyr0ayDVbYlmhyTVsUTyCNRa2ytugZo7U3PgWC9Bsif3OdaWEJZbaJK0isp23rR2fXgMIJuz3icmVDz86_NW-mMKte-zE_PEe1p5DiUddJJWXKpxT7bVH6tXA8ejfY0ygb02Gi3lLWFHiB5dolOI-OuTwwc-1ZA_77ULTBBoxv06toc3SeqpEL5LdpH2sblA', isShort: false },
+      { id: 'Ad7nQIlc0yw', url: 'https://youtube.com/shorts/Ad7nQIlc0yw?feature=share', title: 'AI로 제작한 패션회사 숏폼광고', category: 'SHORTS', thumb: 'https://lh3.googleusercontent.com/aida/ALJJyrCOTzL-wKVUnbATFjT-03wXubx4cqGsynE3fzPShsZ7dFvKukv9FLe7IS82BcaWQGmPhybzHrN_t0_yu3Su8BsGb3lF_gjEsJ09SgVCU_W4WE2y3wforVSGY15fQPjpEW00MHSvtodREqov1yiIqBxgl6UBV2K8v7etK8Zt__IVX8POlWYwAkSX3IFCmeq---26s2nsbqYbpN0-qc2yvmoUW4NDmJIx_jqXYRb8dE8PEALrHO0QsijFhw', isShort: true }
+    ];
+
+    function getVideos() {
+      try {
+        const s = localStorage.getItem(STORAGE_KEY);
+        if (s) {
+          const p = JSON.parse(s);
+          if (Array.isArray(p) && p.length > 0) return p;
+        }
+      } catch (e) {}
+      return DEFAULT_VIDEOS.map(v => ({ ...v }));
+    }
+
+    function saveVideos(list) {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(list)); } catch (e) {}
+    }
+
+    function extractYoutubeId(url) {
+      const m = url.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|shorts\/|embed\/))([A-Za-z0-9_-]{11})/);
+      return m ? m[1] : null;
+    }
+
+    function readFileAsDataUrl(file) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => resolve(reader.result);
+        reader.onerror = reject;
+        reader.readAsDataURL(file);
+      });
+    }
+
+    let videos = getVideos();
+    let editingIndex = null;
+
+    function handleAdminLogin(e) {
+      e.preventDefault();
+      const val = document.getElementById('admin-password-input').value.trim();
+      if (val === 'chai2026' || val === '1234') {
+        unlockAdmin();
+      } else {
+        document.getElementById('auth-error-msg').classList.remove('hidden');
+      }
+    }
+
+    function quickDemoUnlock() {
+      document.getElementById('admin-password-input').value = 'chai2026';
+      unlockAdmin();
+    }
+
+    function unlockAdmin() {
+      document.getElementById('auth-error-msg').classList.add('hidden');
+      document.getElementById('admin-auth-gate').classList.add('hidden');
+      const dash = document.getElementById('admin-dashboard');
+      dash.classList.remove('hidden');
+      dash.classList.add('flex');
+      renderAdminList();
+    }
+
+    function lockAdmin() {
+      document.getElementById('admin-dashboard').classList.add('hidden');
+      document.getElementById('admin-dashboard').classList.remove('flex');
+      document.getElementById('admin-auth-gate').classList.remove('hidden');
+      document.getElementById('admin-password-input').value = '';
+    }
+
+    function toggleEditVideo(idx) {
+      editingIndex = editingIndex === idx ? null : idx;
+      renderAdminList();
+    }
+
+    function resetItemThumbToYoutube(idx) {
+      const urlInput = document.getElementById(`edit-url-${idx}`);
+      const thumbInput = document.getElementById(`edit-thumb-url-${idx}`);
+      const id = extractYoutubeId(urlInput ? urlInput.value : videos[idx].url) || videos[idx].id;
+      if (thumbInput) thumbInput.value = `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
+    }
+
+    async function saveEditedVideo(idx) {
+      const titleInput = document.getElementById(`edit-title-${idx}`);
+      const urlInput = document.getElementById(`edit-url-${idx}`);
+      const thumbUrlInput = document.getElementById(`edit-thumb-url-${idx}`);
+      const thumbFileInput = document.getElementById(`edit-thumb-file-${idx}`);
+
+      const newUrl = urlInput.value.trim() || videos[idx].url;
+      const newId = extractYoutubeId(newUrl) || videos[idx].id;
+      const isShort = newUrl.includes('shorts');
+      let newThumb = thumbUrlInput.value.trim() || videos[idx].thumb;
+
+      if (thumbFileInput && thumbFileInput.files && thumbFileInput.files[0]) {
+        newThumb = await readFileAsDataUrl(thumbFileInput.files[0]);
+      }
+
+      videos[idx] = {
+        ...videos[idx],
+        id: newId,
+        url: newUrl,
+        title: titleInput.value.trim() || videos[idx].title,
+        thumb: newThumb,
+        isShort,
+        category: isShort ? 'SHORTS' : (videos[idx].category || 'AI Video')
+      };
+
+      saveVideos(videos);
+      editingIndex = null;
+      renderAdminList();
+    }
+
+    function renderAdminList() {
+      const container = document.getElementById('admin-video-list');
+      container.innerHTML = videos.map((v, i) => `
+        <div class="flex flex-col gap-gutter-sm p-gutter-md rounded bg-dark-surface-container-low border ${editingIndex === i ? 'border-brand-cyan' : 'border-dark-outline-variant'}">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <span class="font-label text-label-sm text-brand-cyan tabular-nums shrink-0">${String(i + 1).padStart(2, '0')}</span>
+              <img src="${v.thumb}" alt="${v.title}" class="w-20 h-11 object-cover rounded border border-dark-outline-variant shrink-0 bg-dark-surface-container-lowest">
+              <div class="flex flex-col min-w-0">
+                <span class="font-body text-body-md text-dark-on-surface truncate">${v.title}</span>
+                <span class="font-label text-label-sm text-dark-on-surface-variant truncate">${v.url}</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-gutter-xs shrink-0">
+              <button type="button" onclick="toggleEditVideo(${i})" aria-label="제목/링크/썸네일 편집" class="px-gutter-sm h-8 rounded bg-dark-surface-container border border-dark-outline-variant hover:border-brand-cyan font-label text-label-sm text-dark-on-surface flex items-center gap-1 cursor-pointer">
+                <span class="material-symbols-outlined text-title-sm" aria-hidden="true">edit</span>
+                <span>편집</span>
+              </button>
+              <button type="button" onclick="moveVideo(${i}, -1)" ${i === 0 ? 'disabled' : ''} aria-label="위로 이동" class="w-8 h-8 rounded bg-dark-surface-container border border-dark-outline-variant hover:border-brand-cyan disabled:opacity-40 flex items-center justify-center cursor-pointer">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_upward</span>
+              </button>
+              <button type="button" onclick="moveVideo(${i}, 1)" ${i === videos.length - 1 ? 'disabled' : ''} aria-label="아래로 이동" class="w-8 h-8 rounded bg-dark-surface-container border border-dark-outline-variant hover:border-brand-cyan disabled:opacity-40 flex items-center justify-center cursor-pointer">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span>
+              </button>
+              <button type="button" onclick="deleteVideo(${i})" aria-label="삭제" class="w-8 h-8 rounded bg-dark-surface-container border border-dark-outline-variant hover:border-dark-error text-dark-error flex items-center justify-center cursor-pointer">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">delete</span>
+              </button>
+            </div>
+          </div>
+          ${editingIndex === i ? `
+          <div class="pt-gutter-sm mt-gutter-xs border-t border-dark-outline-variant grid grid-cols-1 md:grid-cols-2 gap-gutter-sm">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-dark-on-surface-variant">작품 제목</span>
+              <input id="edit-title-${i}" type="text" value="${v.title.replace(/"/g, '&quot;')}" class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-sm py-gutter-xs text-body-md text-dark-on-surface focus:border-brand-cyan focus:ring-1 focus:ring-brand-cyan focus:outline-none">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-dark-on-surface-variant">원본 YouTube 링크</span>
+              <input id="edit-url-${i}" type="url" value="${v.url}" class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-sm py-gutter-xs text-body-md text-dark-on-surface focus:border-brand-cyan focus:ring-1 focus:ring-brand-cyan focus:outline-none">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-dark-on-surface-variant">썸네일 URL</span>
+              <input id="edit-thumb-url-${i}" type="text" value="${v.thumb.startsWith('data:') ? '' : v.thumb}" placeholder="이미지 URL 또는 비워두기" class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-sm py-gutter-xs text-body-md text-dark-on-surface focus:border-brand-cyan focus:ring-1 focus:ring-brand-cyan focus:outline-none">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-dark-on-surface-variant">새 썸네일 이미지 업로드</span>
+              <input id="edit-thumb-file-${i}" type="file" accept="image/*" class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-sm py-gutter-xs text-body-md text-dark-on-surface-variant file:mr-gutter-sm file:px-gutter-sm file:py-0.5 file:rounded file:border-0 file:bg-dark-surface-container-high file:text-dark-on-surface">
+            </label>
+            <div class="md:col-span-2 flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+              <button type="button" onclick="resetItemThumbToYoutube(${i})" class="px-gutter-sm py-gutter-xs rounded bg-dark-surface-container border border-dark-outline-variant hover:border-brand-cyan font-label text-label-sm text-dark-on-surface-variant cursor-pointer">
+                유튜브 기본 썸네일로 되돌리기
+              </button>
+              <div class="flex items-center gap-gutter-xs">
+                <button type="button" onclick="toggleEditVideo(${i})" class="px-gutter-md py-gutter-xs rounded bg-dark-surface-container border border-dark-outline-variant font-label text-label-sm text-dark-on-surface-variant cursor-pointer">취소</button>
+                <button type="button" onclick="saveEditedVideo(${i})" class="px-gutter-md py-gutter-xs rounded bg-dark-primary-container text-dark-on-primary-container hover:bg-brand-blue font-label text-label-sm cursor-pointer">변경 저장</button>
+              </div>
+            </div>
+          </div>
+          ` : ''}
+        </div>
+      `).join('');
+    }
+
+    function moveVideo(idx, dir) {
+      const target = idx + dir;
+      if (target < 0 || target >= videos.length) return;
+      [videos[idx], videos[target]] = [videos[target], videos[idx]];
+      editingIndex = null;
+      saveVideos(videos);
+      renderAdminList();
+    }
+
+    function deleteVideo(idx) {
+      videos.splice(idx, 1);
+      editingIndex = null;
+      saveVideos(videos);
+      renderAdminList();
+    }
+
+    async function addVideo(e) {
+      e.preventDefault();
+      const url = document.getElementById('new-video-url').value.trim();
+      const title = document.getElementById('new-video-title').value.trim();
+      const thumbUrlInput = document.getElementById('new-video-thumb-url');
+      const thumbFileInput = document.getElementById('new-video-thumb-file');
+      const id = extractYoutubeId(url) || 'U9ZUWtdDu3w';
+
+      let thumb = thumbUrlInput && thumbUrlInput.value.trim()
+        ? thumbUrlInput.value.trim()
+        : `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
+
+      if (thumbFileInput && thumbFileInput.files && thumbFileInput.files[0]) {
+        thumb = await readFileAsDataUrl(thumbFileInput.files[0]);
+      }
+
+      videos.unshift({
+        id,
+        url,
+        title,
+        category: url.includes('shorts') ? 'SHORTS' : 'AI Video',
+        thumb,
+        isShort: url.includes('shorts')
+      });
+      saveVideos(videos);
+      renderAdminList();
+      e.target.reset();
+      const msg = document.getElementById('video-save-msg');
+      msg.classList.remove('hidden');
+      setTimeout(() => msg.classList.add('hidden'), 2000);
+    }
+
+    function saveStudioContent(e) {
+      e.preventDefault();
+      const payload = {
+        headline: document.getElementById('edit-studio-headline').value,
+        description: document.getElementById('edit-studio-desc').value,
+        stat1Val: document.getElementById('edit-stat-1').value,
+        stat2Val: document.getElementById('edit-stat-2').value,
+        stat3Val: document.getElementById('edit-stat-3').value,
+        stat4Val: document.getElementById('edit-stat-4').value,
+      };
+      try { localStorage.setItem('chai_studio_content', JSON.stringify(payload)); } catch (err) {}
+      const msg = document.getElementById('studio-save-msg');
+      msg.classList.remove('hidden');
+      setTimeout(() => msg.classList.add('hidden'), 2000);
+    }
+
+    function saveContactContent(e) {
+      e.preventDefault();
+      const payload = {
+        email: document.getElementById('edit-contact-email').value,
+        phone: document.getElementById('edit-contact-phone').value,
+      };
+      try { localStorage.setItem('chai_contact_content', JSON.stringify(payload)); } catch (err) {}
+      const msg = document.getElementById('contact-save-msg');
+      msg.classList.remove('hidden');
+      setTimeout(() => msg.classList.add('hidden'), 2000);
+    }
+  </script>
+
+
+</body></html>

@@ -1,0 +1,346 @@
+<!DOCTYPE html><html lang="ko" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — chAI Studio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="274143dc537799bc===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-blue': '#0066FF',
+        'brand-cyan': '#00F0FF',
+        'success': '#10B981',
+        'warning': '#F59E0B',
+        'light-primary': '#0050CB',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0066FF',
+        'light-on-primary-container': '#F8F7FF',
+        'light-secondary': '#425CA0',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#9BB4FE',
+        'light-on-secondary-container': '#294487',
+        'light-tertiary': '#A33200',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#CC4204',
+        'light-on-tertiary-container': '#FFF6F4',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#191B24',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D8D9E6',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F3FF',
+        'light-surface-container': '#ECEDFA',
+        'light-surface-container-high': '#E6E7F4',
+        'light-surface-container-highest': '#E1E2EE',
+        'light-on-surface': '#191B24',
+        'light-surface-variant': '#DEE2F5',
+        'light-on-surface-variant': '#424656',
+        'light-outline': '#727687',
+        'light-outline-variant': '#C2C6D8',
+        'light-inverse-surface': '#2E303A',
+        'light-inverse-on-surface': '#EFF0FD',
+        'light-inverse-primary': '#B3C5FF',
+        'dark-primary': '#B3C5FF',
+        'dark-on-primary': '#002B75',
+        'dark-primary-container': '#0066FF',
+        'dark-on-primary-container': '#F8F7FF',
+        'dark-secondary': '#B3C5FF',
+        'dark-on-secondary': '#0A2C6E',
+        'dark-secondary-container': '#284386',
+        'dark-on-secondary-container': '#9AB3FD',
+        'dark-tertiary': '#FFB59D',
+        'dark-on-tertiary': '#5D1900',
+        'dark-tertiary-container': '#CC4204',
+        'dark-on-tertiary-container': '#FFF6F4',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#10131C',
+        'dark-on-background': '#E1E2EE',
+        'dark-surface': '#10131C',
+        'dark-surface-dim': '#10131C',
+        'dark-surface-bright': '#363943',
+        'dark-surface-container-lowest': '#0B0E16',
+        'dark-surface-container-low': '#191B24',
+        'dark-surface-container': '#1D1F28',
+        'dark-surface-container-high': '#272A33',
+        'dark-surface-container-highest': '#32343E',
+        'dark-on-surface': '#E1E2EE',
+        'dark-surface-variant': '#424656',
+        'dark-on-surface-variant': '#C2C6D8',
+        'dark-outline': '#8C90A1',
+        'dark-outline-variant': '#424656',
+        'dark-inverse-surface': '#E1E2EE',
+        'dark-inverse-on-surface': '#2E303A',
+        'dark-inverse-primary': '#0054D6',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Ubuntu"', 'sans-serif'],
+        'label': ['"Space Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&amp;family=Space+Grotesk:wght@500;600;700&amp;family=Space+Mono:wght@400;700&amp;family=Ubuntu:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-dark-surface">
+
+    <!-- Shared Header Shell -->
+    <header class="sticky top-0 z-40 bg-dark-surface-container-lowest/95 border-b border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-lg md:gap-gutter-xl">
+          <a href="../portfolio/Portfolio.html" class="flex items-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan rounded">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAdo3ikEjojcKToSqt5TvtieHbR1Xs64KBJrrLXWks5dgyw5rpg0u2H7PjMRG4KboTgI8HLbvxb6mfhF0H6B3YspRHmrbthXweDwf4-v1hf-YhuqGxS7XHWbQlq61bp3677LHMQxJ02vuUE7YJ8k98fQC2vMwBhIMVjV7cVr5vygc6DnubsPxYDgvpeTwuBJVZwB5PYF6GhyCpxqCV9XgYb0l36gqCzP-WZpEj_wp2s1cS8gkKHqMM17eWp" alt="chAI Studio 로고" class="h-11 w-auto object-contain rounded-sm border border-dark-outline-variant" data-stitch-original-src="54dcc9898fdedc41===../../images/chai-logo-cropped.png">
+          </a>
+
+          <nav aria-label="Primary Navigation" class="flex items-center gap-gutter-sm md:gap-gutter-md">
+            <a href="../studio/ChaiStudio.html" class="px-gutter-md py-gutter-sm rounded font-headline uppercase tracking-wider text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">CHAI STUDIO</span>
+            </a>
+            <a href="../portfolio/Portfolio.html" class="px-gutter-md py-gutter-sm rounded font-headline uppercase tracking-wider text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">PORTFOLIO</span>
+            </a>
+            <a href="../contact/Contact.html" aria-current="page" class="px-gutter-md py-gutter-sm rounded bg-dark-surface-container-high border border-brand-cyan/40 font-headline uppercase tracking-wider text-label-lg text-brand-cyan transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">CONTACT</span>
+            </a>
+          </nav>
+        </div>
+
+        <a href="../admin/Admin.html" aria-label="관리자 페이지" title="Admin" class="inline-flex items-center justify-center w-8 h-8 rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface-variant hover:border-brand-cyan hover:text-brand-cyan font-headline uppercase text-label-sm transition-colors duration-state-change">
+          <span data-design-text-token="label-sm">A</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-lg md:px-page-margin py-section">
+      <div class="flex flex-col gap-gutter-sm mb-gutter-xl pb-gutter-lg border-b border-dark-outline-variant">
+        <span class="font-label text-label-sm text-brand-cyan" data-design-text-token="label-sm">CONTACT &amp; INQUIRY</span>
+        <h1 class="font-display text-display-md-mobile md:text-display-md text-dark-on-surface" data-design-text-token="display-md">프로젝트 제작 및 강의 문의</h1>
+        <p class="font-body text-body-lg text-dark-on-surface-variant max-w-2xl" data-design-text-token="body-lg">
+          AI 영상 제작, 기업 및 기관 출강, 애니메이션 프로덕션 협업 문의를 빠르게 접수합니다.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <!-- Direct Contact Channels -->
+        <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-dark-surface-container border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-12 h-12 rounded bg-dark-surface-container-high border border-dark-outline-variant flex items-center justify-center text-brand-cyan">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">mail</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">MAIL</span>
+                <a id="contact-email" href="mailto:joakorea21@naver.com" class="font-headline text-title-lg text-dark-on-surface hover:text-brand-cyan transition-colors duration-state-change" data-design-text-token="title-lg">joakorea21@naver.com</a>
+              </div>
+            </div>
+            <div class="flex justify-end">
+              <button type="button" onclick="copyText(&#39;joakorea21@naver.com&#39;, this)" class="px-gutter-md py-gutter-xs rounded bg-dark-surface-container-high border border-dark-outline-variant hover:border-brand-cyan font-label text-label-sm text-dark-on-surface cursor-pointer">이메일 복사</button>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-dark-surface-container border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-12 h-12 rounded bg-dark-surface-container-high border border-dark-outline-variant flex items-center justify-center text-brand-cyan">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">call</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">MOBILE</span>
+                <a id="contact-phone" href="tel:01040205005" class="font-headline text-title-lg text-dark-on-surface hover:text-brand-cyan tabular-nums transition-colors duration-state-change" data-design-text-token="title-lg">010 4020 5005</a>
+              </div>
+            </div>
+            <div class="flex justify-end">
+              <button type="button" onclick="copyText(&#39;010 4020 5005&#39;, this)" class="px-gutter-md py-gutter-xs rounded bg-dark-surface-container-high border border-dark-outline-variant hover:border-brand-cyan font-label text-label-sm text-dark-on-surface cursor-pointer">전화번호 복사</button>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-dark-surface-container border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+            <span class="font-label text-label-sm text-brand-cyan" data-design-text-token="label-sm">EXTERNAL LINKS</span>
+            <div class="flex flex-col gap-gutter-sm">
+              <a href="https://soomgo.com/profile/users/17695825?from=my_info_preview" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between py-gutter-sm border-b border-dark-outline-variant/60 text-dark-on-surface hover:text-brand-cyan">
+                <span class="font-body text-body-md" data-design-text-token="body-md">숨고 프로필 (AI 분야 상위 10%)</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+              </a>
+              <a href="http://www.joakorea.co.kr/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between py-gutter-sm border-b border-dark-outline-variant/60 text-dark-on-surface hover:text-brand-cyan">
+                <span class="font-body text-body-md" data-design-text-token="body-md">조아코리아 공식 홈페이지</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+              </a>
+              <a href="https://www.youtube.com/@joa_ani" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between py-gutter-sm text-dark-on-surface hover:text-brand-cyan">
+                <span class="font-body text-body-md" data-design-text-token="body-md">유튜브 채널 (@joa_ani)</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Inquiry Form -->
+        <div class="lg:col-span-7">
+          <form onsubmit="submitInquiry(event)" class="bg-dark-surface-container border border-dark-outline-variant rounded-md p-gutter-xl flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">빠른 문의 보내기</h2>
+              <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">제작 의뢰 또는 강의 일정을 남겨주시면 확인 후 회신드립니다.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">성함 / 기관명</span>
+                <input type="text" required placeholder="홍길동 / (주)조아" class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-gutter-sm text-body-md text-dark-on-surface placeholder-dark-outline focus:border-brand-cyan focus:ring-1 focus:ring-brand-cyan focus:outline-none">
+              </label>
+
+              <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">회신 연락처 또는 이메일</span>
+                <div class="relative flex items-center">
+                  <span class="material-symbols-outlined absolute left-gutter-md text-dark-outline pointer-events-none" aria-hidden="true">mail</span>
+                  <input type="text" required placeholder="you@company.com / 010-0000-0000" class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant pl-10 pr-gutter-md py-gutter-sm text-body-md text-dark-on-surface placeholder-dark-outline focus:border-brand-cyan focus:ring-1 focus:ring-brand-cyan focus:outline-none">
+                </div>
+              </label>
+            </div>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">문의 유형</span>
+              <select class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-gutter-sm text-body-md text-dark-on-surface focus:border-brand-cyan focus:ring-1 focus:ring-brand-cyan focus:outline-none">
+                <option value="production">AI 영상 / 애니메이션 제작 의뢰</option>
+                <option value="lecture">기업 · 기관 · 대학 AI 실전 강의</option>
+                <option value="consulting">AI 파이프라인 도입 컨설팅</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">문의 내용</span>
+              <textarea rows="5" required placeholder="프로젝트 일정, 예산 범위 또는 희망하시는 강의 커리큘럼을 간단히 적어주세요." class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-gutter-sm text-body-md text-dark-on-surface placeholder-dark-outline focus:border-brand-cyan focus:ring-1 focus:ring-brand-cyan focus:outline-none"></textarea>
+            </label>
+
+            <div class="flex items-center justify-between gap-gutter-md pt-gutter-sm">
+              <span id="inquiry-status" class="font-label text-label-sm text-success hidden" data-design-text-token="label-sm">문의가 정상적으로 접수되었습니다.</span>
+              <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="ml-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded bg-dark-primary-container text-dark-on-primary-container hover:bg-brand-blue transition-colors duration-state-change cursor-pointer">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">문의 보내기</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </main>
+
+    <!-- Shared Footer Shell -->
+    <footer class="border-t border-dark-outline-variant bg-dark-surface-container-lowest">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">chAI Studio</span>
+          <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Mail: joakorea21@naver.com</p>
+          <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Mobile: 010 4020 5005</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-md">
+          <a href="https://soomgo.com/profile/users/17695825?from=my_info_preview" target="_blank" rel="noopener noreferrer" class="font-label text-label-sm text-dark-on-surface-variant hover:text-brand-cyan transition-colors duration-state-change">프로필</a>
+          <span class="text-dark-outline-variant">/</span>
+          <a href="http://www.joakorea.co.kr/" target="_blank" rel="noopener noreferrer" class="font-label text-label-sm text-dark-on-surface-variant hover:text-brand-cyan transition-colors duration-state-change">조아코리아</a>
+          <span class="text-dark-outline-variant">/</span>
+          <a href="https://www.youtube.com/@joa_ani" target="_blank" rel="noopener noreferrer" class="font-label text-label-sm text-dark-on-surface-variant hover:text-brand-cyan transition-colors duration-state-change">YouTube</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    try {
+      const savedContact = localStorage.getItem('chai_contact_content');
+      if (savedContact) {
+        const c = JSON.parse(savedContact);
+        if (c.email) {
+          const el = document.getElementById('contact-email');
+          el.textContent = c.email;
+          el.href = 'mailto:' + c.email;
+        }
+        if (c.phone) {
+          const ph = document.getElementById('contact-phone');
+          ph.textContent = c.phone;
+          ph.href = 'tel:' + c.phone.replace(/\s+/g, '');
+        }
+      }
+    } catch (e) {}
+
+    function copyText(text, btn) {
+      if (navigator.clipboard) navigator.clipboard.writeText(text).catch(() => {});
+      const prev = btn.textContent;
+      btn.textContent = '복사 완료';
+      setTimeout(() => { btn.textContent = prev; }, 1500);
+    }
+
+    function submitInquiry(e) {
+      e.preventDefault();
+      document.getElementById('inquiry-status').classList.remove('hidden');
+      e.target.reset();
+    }
+  </script>
+
+
+</body></html>
